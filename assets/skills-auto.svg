@@ -71,7 +71,7 @@
   <rect x="220" y="308" width="540" height="16" rx="3" fill="#3A2A1A" stroke="#8A4B00" stroke-width="1.5"/>
   <rect x="222" y="310" width="20" height="12" rx="2" fill="#FF7B00"/>
   <rect x="222" y="310" width="20" height="5" rx="2" fill="#FFFFFF" opacity="0.28"/>
-  <text x="782" y="321" font-size="13" font-weight="700" fill="#FFD93B">0.7%</text>
+  <text x="782" y="321" font-size="13" font-weight="700" fill="#FFD93B">0.6%</text>
   <g transform="translate(44,352)">
     <rect x="4" y="0" width="14" height="4" fill="#E52521"/>
     <rect x="0" y="4" width="22" height="8" fill="#E52521"/>
